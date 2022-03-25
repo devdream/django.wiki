@@ -23,7 +23,8 @@
   - https://wikidocs.net/book/4223
  
 
-# python 참고
+***
+
 - 점프투 파이썬
   - https://wikidocs.net/book/1
 - 
